@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <RootNamespace>RokugaMuonMapKoubou</RootNamespace>
+    <AssemblyName>RokugaMuonMapKoubou</AssemblyName>
+    <StartupObject>RokugaMuonMapKoubou.Program</StartupObject>
+    <Version>1.0.0</Version>
+    <Product>録画無音マップ工房 (無料版)</Product>
+    <Description>録画ファイル(mp4/mkv)を切り取らず・変更せず、ffmpeg silencedetectで無音区間を時間軸マップ・一覧・CSV・YouTubeチャプター風マーカー下書きとして可視化する配信者用ツール。</Description>
+    <OptionStrict>On</OptionStrict>
+    <OptionExplicit>On</OptionExplicit>
+    <MyType>Empty</MyType>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+  </PropertyGroup>
+</Project>
